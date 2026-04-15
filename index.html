@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Stages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 Plateforme de Gestion des Stages</h1>
+</header>
+
+<section class="form-container">
+    <h2>Ajouter une demande de stage</h2>
+
+    <form id="stageForm">
+        <label> Nom et Prenom :</label>
+        <input type="text" id="nom" placeholder="Nom de l'étudiant" required>
+        <label>Filiere :</label>
+        <input type="text" id="filiere" placeholder="Filière" required>
+        <label>Nom de l'entreprise :</label>
+        <input type="text" id="entreprise" placeholder="Entreprise" required>
+        <label>Date début :</label>
+      <input type="date" id="date" required>
+
+     <label>Date fin :</label>
+      <input type="date" id="date_fin" required>
+<label>Statut :</label>
+        <select id="statut">
+            <option value="En attente">En attente</option>
+            <option value="Accepté">Accepté</option>
+            <option value="Refusé">Refusé</option>
+        </select>
+
+        <button type="submit">Ajouter</button>
+    </form>
+</section>
+
+<section class="search">
+    <input type="text" id="search" placeholder="🔍 Rechercher...">
+</section>
+
+<section class="table-container">
+    <h2>Liste des stages</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Filière</th>
+                <th>Entreprise</th>
+                <th>Date debut</th>
+                <th>Date fin</th>
+                <th>Statut</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+</section>
+
+<section class="stats">
+    <h3>Total stages : <span id="total">0</span></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

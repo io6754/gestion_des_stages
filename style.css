@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+label{
+    color:white;
+    font-weight:bold;
+    display:block;
+    margin-top:10px;
+}
+
+.form-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0072ff;
+    transform: scale(1.05);
+}
+
+.search {
+    text-align: center;
+    margin: 20px;
+}
+
+.search input {
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.table-container {
+    width: 95%;
+    margin: auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: rgba(0,0,0,0.5);
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.btn-edit {
+    background: orange;
+}
+
+.btn-delete {
+    background: red;
+}
+
+.stats {
+    text-align: center;
+    margin: 20px;
+    font-size: 20px;
+}
